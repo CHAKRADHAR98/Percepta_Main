@@ -188,7 +188,7 @@ class TaskAnnotationInterface:
         self._create_widgets()
 
     def _create_widgets(self):
-        """Create simplified annotation widgets"""
+        """Create annotation widgets"""
 
         # Title
         self.title = widgets.HTML(
@@ -347,7 +347,7 @@ class TaskAnnotationInterface:
         with self.validation_output:
             clear_output()
 
-print("✓ Simplified TaskAnnotationInterface class defined!")
+print("✓ TaskAnnotationInterface class defined!")
 
 # ============================================================================
 # CELL 3.6: IPFS Video Downloader
@@ -534,7 +534,6 @@ annotator = TaskAnnotationInterface(config)
 annotator.display()
 
 print("\n" + "="*70)
-print("⚠️ IMPORTANT: After filling the form above, run the NEXT cell")
 print("="*70)
 
 # ============================================================================
@@ -913,7 +912,7 @@ class EnhancedBimanualHandTracker:
         return left_candidate, right_candidate
 
     def process_video(self, video_path):
-        """Enhanced video processing with fallback detection"""
+        """video processing with fallback detection"""
         cap = cv2.VideoCapture(video_path)
 
         if not cap.isOpened():
